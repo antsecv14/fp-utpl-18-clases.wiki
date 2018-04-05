@@ -1,4 +1,4 @@
-#**Opciones de entrega de trabajos en fundamentos de la programacion**
+**Opciones de entrega de trabajos en fundamentos de la programacion**
 #### 1. pdf
 #### 2. presentaciones en impres.js
 #### 3. paginas en github
