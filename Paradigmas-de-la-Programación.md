@@ -6,4 +6,4 @@ En resumidas palabras un paradigma de programación es la manera en que piensa e
 
 **Tipos de paradigmas**
 
-##**Paradigma imperativo**
+**Paradigma imperativo**
